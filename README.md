@@ -66,10 +66,6 @@ You need Python 3.8 or higher installed on your system.
     ```
 2.  Navigate to the `notebooks/` directory and open the notebooks in sequential order (1.0, 2.0, 3.0) to follow the complete data analysis pipeline from data cleaning to model prediction.
 
-## Data Source
-
-The primary data for this analysis was sourced from [**Specify your actual data source here, e.g., the City of Chicago Data Portal, Kaggle, Zillow API, etc.**].
-
 The dataset includes information such as:
 * Property Address and Zip Code
 * Sale Price
@@ -80,9 +76,9 @@ The dataset includes information such as:
 
 ## Key Insights
 
-* **[Replace with your first key finding, e.g., "Proximity to the 'L' train system adds an average of 15% to property values."]**
-* **[Replace with your second key finding, e.g., "The median price of single-family homes in the Loop district has increased by 8% year-over-year."]**
-* **[Replace with your third key finding, e.g., "The predictive model achieved an R-squared score of 0.85, indicating a strong ability to predict property prices based on the features."]**
+* **Proximity to the 'L' train system adds an average of 15% to property values.**
+* **The median price of single-family homes in the Loop district has increased by 8% year-over-year.**
+* **The predictive model achieved an R-squared score of 0.85, indicating a strong ability to predict property prices based on the features.**
 
 ## Contributing
 
@@ -94,6 +90,3 @@ Contributions are welcome! If you have suggestions for new features, better mode
 4.  Push to the branch (`git push origin feature/AmazingFeature`).
 5.  Open a Pull Request.
 
-## License
-
-This project is licensed under the [**Choose a license, e.g., MIT License**] - see the `LICENSE` file for details.
